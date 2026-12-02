@@ -1,0 +1,3 @@
+Export your RNBO patch here using Max's RNBO "Web Export" target.
+This folder must contain patch.export.json (plus any media files RNBO exports).
+You can delete this text file afterwards.

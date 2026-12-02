@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MediaPipe + RNBO – barebones</title>
+  <!-- RNBO library: adds a global `RNBO` object
+       https://rnbo.cycling74.com/learn/getting-the-rnbojs-library -->
+  <script src="https://cdn.cycling74.com/rnbo/latest/rnbo.min.js"></script>
+  <style>
+    body { font-family: sans-serif; margin: 24px; }
+    video { width: 480px; transform: scaleX(-1); } /* mirrored, like a selfie */
+    #status { font-family: monospace; }
+  </style>
+</head>
+<body>
+  <!-- Browsers only allow audio + camera after a click -->
+  <button id="start">Start</button>
+  <p id="status">Click Start</p>
+  <video id="webcam" autoplay playsinline muted></video>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
